@@ -1,6 +1,6 @@
 {
   "name": "authored-links",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Add an Authored link to an email, message, post, or document that an agent writes for you. Useful for Claude Duet, ChatGPT Dot, and other personal agents.",
   "author": {
     "name": "authored.fyi",
