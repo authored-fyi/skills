@@ -1,0 +1,12 @@
+{
+  "name": "authored-links",
+  "version": "0.2.0",
+  "description": "Add an Authored link to work an agent writes for you.",
+  "author": {
+    "name": "authored.fyi",
+    "url": "https://authored.fyi"
+  },
+  "homepage": "https://authored.fyi/ai-toolkit.html",
+  "license": "MIT",
+  "displayName": "Authored Links"
+}
