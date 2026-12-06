@@ -1,6 +1,6 @@
 ---
 name: authored-links
-description: Use when drafting outgoing emails, messages, posts, or documents, or when asked to add a link that indicates AI or human authorship. Useful for Claude Duet, ChatGPT dots, and other personal agents.
+description: Use when drafting outgoing emails, messages, posts, or documents, or when asked to add a link that indicates AI or human authorship. Useful for Claude Duet, ChatGPT Dot, and other personal agents.
 ---
 
 # Authored Links
