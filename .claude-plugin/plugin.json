@@ -1,12 +1,13 @@
 {
   "name": "authored-links",
-  "version": "0.2.0",
-  "description": "Add an Authored link to an email, message, post, or document that an agent writes for you.",
+  "version": "0.2.1",
+  "description": "Add an Authored link to an email, message, post, or document that an agent writes for you. Useful for Claude Duet, ChatGPT dots, and other personal agents.",
   "author": {
     "name": "authored.fyi",
     "url": "https://authored.fyi"
   },
   "homepage": "https://authored.fyi/ai-toolkit.html",
   "license": "MIT",
+  "repository": "https://github.com/authored-fyi/skills",
   "displayName": "Authored Links"
 }
